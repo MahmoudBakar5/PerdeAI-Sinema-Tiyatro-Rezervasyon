@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-salon font-sans text-isik antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-afis font-normal;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-pirinc;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ana {
+    @apply btn bg-pirinc text-salon hover:bg-[#f3c26a];
+  }
+  .btn-ikincil {
+    @apply btn border border-kenar text-isik hover:border-duman;
+  }
+  .girdi {
+    @apply w-full rounded-lg border border-kenar bg-salon px-3 py-2.5 text-sm text-isik placeholder:text-duman/60 focus:border-pirinc focus:outline-none;
+  }
+  .panel {
+    @apply rounded-2xl border border-kenar bg-koltuk;
+  }
+}
+
+/* Kadife perde: dikey kıvrımlar */
+.kadife {
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.55)),
+    repeating-linear-gradient(90deg, #3d0b17 0, #8e1f35 28px, #b02c45 40px, #7a1a2e 56px, #3d0b17 80px);
+}
+
+.sahne-isigi {
+  background: radial-gradient(ellipse 60% 70% at 50% 0%, rgba(232, 176, 75, 0.2), transparent 70%);
+}
+
+/* Bilet koçanındaki delikli ayırma çizgisi */
+.delikli {
+  border-left: 2px dashed #382a3e;
+}
+
+dialog {
+  color: inherit;
+}
+dialog::backdrop {
+  background: rgba(6, 3, 8, 0.82);
+}

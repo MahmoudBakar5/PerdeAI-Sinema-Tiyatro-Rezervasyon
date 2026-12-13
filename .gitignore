@@ -1,0 +1,40 @@
+# Python & Sanal Ortamlar
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite Veritabani (Ilk calistirmada otomatik olusturulur ve ornek verilerle doldurulur)
+*.db
+*.sqlite
+*.sqlite3
+
+# Node.js / Vite / React
+node_modules/
+node-v*/
+node-v26/
+frontend/node_modules/
+node-v*/
+node-v26/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ortam Degiskenleri ve IDE Dosyalari
+.env
+.env.local
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db

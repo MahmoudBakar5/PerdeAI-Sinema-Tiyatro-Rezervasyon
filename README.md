@@ -121,4 +121,3 @@ python -m pytest -v
 * Detaylı mimari gerekçelendirme, tasarım desenleri, **UML Class & Use Case Diyagramları** ve **SOLID/DRY/KISS/YAGNI** tablosu için: [`PROJE_RAPORU.md`](./PROJE_RAPORU.md)
 * Jüri sunumu ve teknik soru-cevap hazırlığı için: [`SUNUM_REHBERI.md`](./SUNUM_REHBERI.md)
 
-**Geliştirici:** Mahmoud Bakar
